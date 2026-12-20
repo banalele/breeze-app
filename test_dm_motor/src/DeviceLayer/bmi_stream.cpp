@@ -610,7 +610,7 @@ static void imu_ekf_xhat_init()
  */
 static int stream_init(void)
 {
-	struct rtio_sqe *handle;
+	rtio_sqe_handle_t handle;
 	int ret;
 	// 启动传感器数据流包括了寄存器配置
 	ret = sensor_stream(&accel_iodev, &ctx, (void *)accel_dev, &handle);
